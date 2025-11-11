@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*,
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fc;
+        }
+
+        .wrapper {
+            display: flex;
+            width: 100%;
+        }
+
+        #sidebar {
+            min-width: 250px;
+            max-width: 250px;
+            background: #1a1b1f;
+            color: #ffffff;
+            transition: all 0.3s;
+        }
+
+        #sidebar.collapsed {
+            width: 80px;
+        }
+
+        #content {
+            flex: 1;
+            transition: all 0.3s;
+            padding: 15px;
+        }
+
+        #sidebar .sidebar-logo {
+            padding: 15px;
+            text-align: center;
+            background: #26282c;
+        }
+
+        #sidebar ul.sidebar-nav {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        #sidebar ul.sidebar-nav li.sidebar-item {
+            padding: 8px 0;
+        }
+
+        #sidebar ul.sidebar-nav li.sidebar-item a.sidebar-link {
+            text-decoration: none;
+            color: #d1d1d1;
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            transition: all 0.3s;
+        }
+
+        #sidebar ul.sidebar-nav li.sidebar-item a.sidebar-link:hover {
+            background: #34363a;
+        }
+
+        #sidebar ul.sidebar-nav li.sidebar-header {
+            padding: 15px;
+            font-size: 12px;
+            color: #686868;
+            text-transform: uppercase;
+        }
+
+        #sidebar .btn {
+            text-align: left;
+            padding: 0;
+        }
